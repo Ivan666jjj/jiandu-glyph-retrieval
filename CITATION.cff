@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or evaluation protocol, please cite it as below."
+title: "面向简牍残字的候选检索：实现选择、评估协议与语言先验权重"
+type: software
+authors:
+  - family-names: "严"
+    given-names: "毓焕"
+    alias: "Ivan666jjj"
+    affiliation: "中国人民大学文学院"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/Ivan666jjj/jiandu-glyph-retrieval"
+keywords:
+  - "简牍"
+  - "残字"
+  - "字形检索"
+  - "DeepJiandu"
+  - "digital-humanities"
+  - "evaluation-protocol"
+references:
+  - type: article
+    title: "DeepJiandu Dataset for Character Detection and Recognition on Jiandu Manuscript"
+    authors:
+      - family-names: "Liu"
+        given-names: "Yiran"
+      - family-names: "Zhang"
+        given-names: "Qiang"
+      - family-names: "Qi"
+        given-names: "Yue"
+    journal: "Scientific Data"
+    volume: 12
+    start: 398
+    year: 2025
+    doi: "10.1038/s41597-025-04716-3"
